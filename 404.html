@@ -4,11 +4,16 @@
   <meta charset="utf-8">
   <title>Appunti SSPSS</title>
   <meta name="robots" content="noindex">
-  <link rel="canonical" href="https://therealcb.github.io/04_SSPSS/">
-  <meta http-equiv="refresh" content="0; url=/04_SSPSS/">
-  <script>location.replace("/04_SSPSS/" + location.search + location.hash);</script>
+  <link rel="canonical" href="https://appunti-sspss.pages.dev/">
+  <meta http-equiv="refresh" content="0; url=https://appunti-sspss.pages.dev/">
+  <script>
+    // Il sito si è spostato su Cloudflare: i vecchi link /04_SSPSS/... portano alla stessa pagina sul nuovo indirizzo
+    var p = location.pathname, old = "/04_SSPSS/";
+    var rest = p.indexOf(old) === 0 ? p.slice(old.length) : "";
+    location.replace("https://appunti-sspss.pages.dev/" + rest + location.search + location.hash);
+  </script>
 </head>
 <body>
-  <p>Reindirizzamento agli <a href="/04_SSPSS/">Appunti SSPSS</a>…</p>
+  <p>Il sito si è spostato: <a href="https://appunti-sspss.pages.dev/">appunti-sspss.pages.dev</a></p>
 </body>
 </html>
